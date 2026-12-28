@@ -6,6 +6,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Grafos",
+      "request": "launch",
+      "mainClass": "aula15.Grafos",
+      "projectName": "estrutura-de-dados_78b01bff"
+    },
+    {
+      "type": "java",
+      "name": "Arvore",
+      "request": "launch",
+      "mainClass": "aula12.Arvore",
+      "projectName": "estrutura-de-dados_78b01bff"
+    },
+    {
+      "type": "java",
       "name": "Principal",
       "request": "launch",
       "mainClass": "java.aula08.Principal",
